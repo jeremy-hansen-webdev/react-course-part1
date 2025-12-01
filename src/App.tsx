@@ -1,7 +1,11 @@
-import UserList from "./components/UserList";
+import FormAddProduct from "./components/FormAddProduct";
 
 function App() {
-  return <UserList />;
+  return (
+    <>
+      <FormAddProduct />
+    </>
+  );
 }
 
 export default App;
